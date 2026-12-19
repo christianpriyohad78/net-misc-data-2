@@ -1,0 +1,30 @@
+{
+  "title": "Corpse Bride",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Corpse Bride.mp4",
+  "segmentTime": 4,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Corpse Bride.Indonesian.srt",
+      "cues": 858,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Corpse Bride.English.srt",
+      "cues": 2019,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt0121164",
+  "createdAt": "2026-12-19T21:46:53Z",
+  "imdbId": "tt0121164"
+}
